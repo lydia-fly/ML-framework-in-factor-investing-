@@ -3,11 +3,17 @@ This project translates and extends a series of factor investing applications fr
 
 # Modules: 
 A1 – Data Collection & Fama-MacBeth Regressions: Downloaded equity/factor data, implemented cross-sectional regressions, and visualized pricing anomalies
+
 A2 – Portfolio Construction: Built equal-weight and optimized portfolios; implemented rolling window backtests
+
 A3 – LASSO & Sparse Portfolios: Applied penalized regressions (Lasso, Ridge, Elastic Net) to predict returns and construct sparse portfolios
+
 A4 – Data Preprocessing & Feature Engineering: Handled missing data, scaling, categorical encoding, and imputation for financial features
+
 A5 – Decision Trees & Random Forests: Implemented tree-based methods (CART, Random Forests, XGBoost) for factor prediction and portfolio weighting
+
 A6 – Neural Networks: Built feedforward and recurrent neural networks (Keras/TensorFlow) to forecast returns
+
 A7 – Validation & Hyperparameter Tuning: Conducted grid search, studied variance–bias tradeoff, and optimized tree/NN models
 
 # Acknowledgement
